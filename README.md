@@ -2,15 +2,11 @@
 
 El centro de ventas de VANTIA: prospectos, pipeline, llamadas y WhatsApp, agenda, tareas y estadísticas. Funciona en computadora, iPad y celular.
 
-- Dirección: `https://ikercordova.github.io/VANTIA-PROSPECCION-/` (sale de `docs/`; hay que activar GitHub Pages una vez, ver abajo)
+- Dirección: **https://ikercordova.github.io/VANTIA-PROSPECCION-/ventas/** (sale de `ventas/`; el `index.html` de la raíz manda ahí)
 - Se puede usar desde el primer momento, sin cuenta. Los datos quedan **solo en ese dispositivo**.
 - Para ver lo mismo en el celular y en la computadora hay que conectar Supabase una vez.
 
-## Ponerla en línea (una sola vez)
-
-1. En GitHub, en este repositorio: **Settings → Pages**.
-2. En *Build and deployment* elige **Deploy from a branch**, rama **main**, carpeta **/docs**, y presiona **Save**.
-3. En uno o dos minutos queda en la dirección de arriba. Después se actualiza sola con cada cambio que llegue a `main`.
+GitHub Pages publica la rama `main` desde la carpeta raíz (**/ (root)**); no hay que cambiarlo. Cada cambio que llega a `main` se publica solo en uno o dos minutos.
 
 ## Conectar celular y computadora (una sola vez)
 
@@ -53,7 +49,7 @@ npm run dev          # http://localhost:3000
 npm run typecheck
 npm test             # reglas de negocio
 npm run build && npm run e2e   # app completa, computadora y celular
-npm run publicar     # escribe docs/, lo que publica GitHub Pages
+npm run publicar     # escribe ventas/, lo que publica GitHub Pages
 ```
 
 `npm run publicar` usa la ruta de GitHub Pages; para volver a correr las pruebas e2e hay que hacer `npm run build` antes. Las pruebas de nube se saltan si no hay un Supabase **de pruebas** en `SUPABASE_URL` y `SUPABASE_ANON_KEY`; crean cuentas, así que no uses el real.

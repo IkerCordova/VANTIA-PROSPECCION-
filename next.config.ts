@@ -3,7 +3,7 @@ import type { NextConfig } from 'next';
 /**
  * Exportación estática: `npm run build` genera /out, listo para GitHub Pages, Vercel o cualquier hosting.
  * No hay servidor propio: la app habla directo con Supabase y la seguridad vive en la base (RLS).
- * BASE_PATH permite publicar en una subcarpeta (GitHub Pages: /VANTIA-PROSPECCION-).
+ * BASE_PATH permite publicar en una subcarpeta (GitHub Pages: /VANTIA-PROSPECCION-/ventas).
  */
 const basePath = process.env.BASE_PATH ?? '';
 

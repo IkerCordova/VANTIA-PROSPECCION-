@@ -2,7 +2,7 @@
 @import 'tw-animate-css';
 @import '@fontsource-variable/geist/index.css';
 @import '@fontsource-variable/archivo/wdth.css';
-@source not "../../docs";
+@source not "../../ventas";
 
 /* Negro, blanco y rojo VANTIA (#e4002b, el del catálogo). El rojo se reserva para la acción principal y lo que urge. */
 :root {
